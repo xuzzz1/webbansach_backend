@@ -1,5 +1,6 @@
 package com.example.webbansach_backend;
 
+import com.example.webbansach_backend.enitity.TheLoai;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
@@ -9,5 +10,6 @@ public class WebbansachBackendApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(WebbansachBackendApplication.class, args);
 	}
+
 
 }
